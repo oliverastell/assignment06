@@ -11,12 +11,12 @@ create table A01502948_user(
 
 create table A01502948_user_timeline (
     id int not null auto_increment,
-    user int not null,
+    user_id int not null,
     date date not null,
     post varchar(200) not null,
     time timestamp not null,
     views int not null,
 
     primary key (id),
-    foreign key (user) references A01502948_user(id)
+    foreign key (user_id) references A01502948_user(id)
 );

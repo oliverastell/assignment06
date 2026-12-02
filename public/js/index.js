@@ -1,9 +1,5 @@
 
 
-// Table Handling
-const byDifficulty = document.querySelector("#choose-lang-by-difficulty")
-const byPopularity = document.querySelector("#choose-lang-by-popularity")
-const graphContent = document.querySelector("#graph-content")
 
 function jsonTableToHtml(json) {
     const table = document.createElement("table")
@@ -34,6 +30,10 @@ function jsonTableToHtml(json) {
     return table
 }
 
+function parseHtml(text) {
+    return new DOMParser().parseFromString(text, "text/html").body.firstElementChild
+}
+
 async function handleTable(response) {
     const contentType = response.headers.get("Content-Type")
 
@@ -41,10 +41,21 @@ async function handleTable(response) {
         return jsonTableToHtml(await response.json())
         // graphContent.replaceChildren(jsonTableToHtml(await response.json()))
     }
-    else if (contentType === "application/html") {
-        return new DOMParser().parseFromString(await response.text(), "text/html").body.firstElementChild
+    else if (contentType === "text/html") {
+        return parseHtml(await response.text())
     }
 }
+
+
+const showComments = document.querySelector("#show-comments")
+const byDifficulty = document.querySelector("#choose-lang-by-difficulty")
+const byPopularity = document.querySelector("#choose-lang-by-popularity")
+const graphContent = document.querySelector("#graph-content")
+
+showComments.addEventListener("click", async () => {
+    const response = await fetch("/timeline/1/")
+    graphContent.replaceChildren(parseHtml(await response.text()))
+})
 
 byDifficulty.addEventListener("click", async () => {
     const response = await fetch("/langs_difficulty")
