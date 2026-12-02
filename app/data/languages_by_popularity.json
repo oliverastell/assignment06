@@ -1,0 +1,62 @@
+{
+  "Language": [
+    "Python",
+    "C",
+    "Java",
+    "C++",
+    "C#",
+    "JavaScript",
+    "R",
+    "Go",
+    "Visual Basic",
+    "Rust"
+  ],
+  "Tiobe Ranking": [
+    "20.86%",
+    "11.48%",
+    "8.89%",
+    "8.35%",
+    "3.39%",
+    "2.42%",
+    "2.27%",
+    "1.88%",
+    "1.69%",
+    "1.63%"
+  ],
+  "Created By": [
+    "Guido van Rossum",
+    "Dennis Ritchie",
+    "James Gosling",
+    "Bjarne Stroustrup",
+    "Anders Hejlsberg",
+    "Brendan Eich",
+    "Ross Ihaka and Robert Gentleman",
+    "Rob Pike",
+    "Alan Cooper",
+    "Graydon Hoare"
+  ],
+  "Source File Name Extension": [
+    ".py",
+    ".c, .h",
+    ".java",
+    ".cpp, .hpp",
+    ".cs",
+    ".js",
+    ".r",
+    ".go",
+    ".vb",
+    ".rs"
+  ],
+  "Distribution/Compatibility": [
+    "Cross-Platform Source Code (.py)",
+    "Native Compilation (native)",
+    "Cross-Platform Bytecode (.jar)",
+    "Native Compilation (native)",
+    "Native Bytecode (.exe)",
+    "Cross-Platform Source Code (.js)",
+    "Cross-Platform Source Code (.r)",
+    "Native Compilation (native)",
+    "Native Bytecode (.exe)",
+    "Native Compilation (native)"
+  ]
+}
